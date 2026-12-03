@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="#快速开始">快速开始</a> · <a href="docs/OPERATIONS.md">运行配置</a> · <a href="docs/EVALUATION_CONFIG_REFERENCE.md">评估指南</a> · <a href="CONTRIBUTING.md">参与贡献</a>
+  <a href="#快速开始">快速开始</a> · <a href="docs/OPERATIONS.md">运行配置</a> · <a href="docs/EVALUATION_CONFIG_REFERENCE.md">评估指南</a> · <a href="CONTRIBUTING.md">参与贡献</a> · <a href="https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval">3Chat.ai 官网</a> · <a href="https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry">免费试用</a>
 </p>
 
 <p align="center">
@@ -126,3 +126,8 @@ npm --prefix frontend run dev
 ## 许可证
 
 [Apache License 2.0](LICENSE)。
+
+## 关于 3Chat.ai
+
+由 [**3Chat.ai**](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval) 开源维护——面向社媒与私域成交的 AI Sales Agent。  
+[访问官网](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval) · [免费试用](https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry) · [开发者文档](https://threechatai.redocly.app/guides/getting-started?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval) · [ρ-bench 评测](https://github.com/3ChatAI-NCT/rho-bench) · [Hugging Face](https://huggingface.co/3chat)
