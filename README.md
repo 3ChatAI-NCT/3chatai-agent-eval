@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="#quick-start">Quick start</a> · <a href="docs/OPERATIONS.md">Configuration</a> · <a href="docs/EVALUATION_CONFIG_REFERENCE.md">Evaluation guide</a> · <a href="CONTRIBUTING.md">Contributing</a>
+  <a href="#quick-start">Quick start</a> · <a href="docs/OPERATIONS.md">Configuration</a> · <a href="docs/EVALUATION_CONFIG_REFERENCE.md">Evaluation guide</a> · <a href="CONTRIBUTING.md">Contributing</a> · <a href="https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval">3Chat.ai Website</a> · <a href="https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry">Start Free Trial</a>
 </p>
 
 <p align="center">
@@ -126,3 +126,8 @@ Bug reports, proposals, and focused pull requests are welcome. Start with the [c
 ## License
 
 [Apache License 2.0](LICENSE).
+
+## About 3Chat.ai
+
+Built by [**3Chat.ai**](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval) — an AI sales agent built to close across social and messaging channels.  
+[Official Website](https://www.3chat.ai/?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval) · [Start Free Trial](https://app.3chat.ai/chat/login?utm_source=github&utm_medium=channel_link&utm_campaign=freetrial_entry) · [Open API Docs](https://threechatai.redocly.app/guides/getting-started?utm_source=github&utm_medium=referral&utm_campaign=open_source_tools&utm_content=agent_eval) · [ρ-bench Benchmark](https://github.com/3ChatAI-NCT/rho-bench) · [Hugging Face](https://huggingface.co/3chat)
